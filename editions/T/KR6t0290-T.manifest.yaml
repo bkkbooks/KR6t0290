@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6t0290/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0290/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0290_001-T.yaml, hash: 'sha256:facb5bd536969b3054907c9e1462daee510cf7972e55391182b66441e0c572d1'}
+  - {seq: 2, filename: KR6t0290_002-T.yaml, hash: 'sha256:5b774570b4a541c7738ad291cd0cda97d7c2c2521bd42fd86264a11fc48764a4'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0290_001-T.markers.yaml, hash: 'sha256:c8608f7c81d014a8e79b423b7b93358044892f33aa0ae018641e2efc19114079'}
+  - {seq: 2, role: markers, filename: assets/KR6t0290_002-T.markers.yaml, hash: 'sha256:946895359ae85c7b4e00d358ba3062b0e1247c832761023f6ba7a5c46b1548f7'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 13815
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 15919
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6t0290_T_002-0329c19.h.2
+    span:
+    - body
+    - 0
+    - 15919
+  label: 永平元禪師清規卷下
+  type: section
+  level: 2
+metadata:
+  title: 永平清規
+  identifiers:
+    krp: KR6t0290
+    canon: T
+    vol: '82'
+    'no': '2584'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0290.xml
+  edition:
+    short: T
+hash: sha256:cc2f5ac4385d2ddf83a3e26351ebddf491bcf4f5337bb265ff5c65962a737c75
